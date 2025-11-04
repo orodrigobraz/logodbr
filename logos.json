@@ -1,0 +1,64 @@
+{
+    "logomarcas": [
+      {
+        "marca_id": 1,
+        "nome": "Nubank",
+        "pais_origem": "Brasil",
+        "ano_fundacao": 2013,
+        "fundador": "David Vélez, Cristina Junqueira, Edward Wible",
+        "sede": "São Paulo, Brasil",
+        "site_oficial": "https://www.nubank.com.br",
+        "logomarca_imagem": "/Logos/Nubank_logo_2021.svg"
+      },
+      {
+        "marca_id": 2,
+        "nome": "Warner Bros. Pictures",
+        "pais_origem": "Estados Unidos",
+        "ano_fundacao": 1923,
+        "fundador": "Warner Brothers",
+        "sede": "Burbank, Califórnia",
+        "site_oficial": "https://www.warnerbros.com",
+        "logomarca_imagem": "/Logos/warner-bros-international-television-production-seeklogo.svg"
+      },
+      {
+        "marca_id": 3,
+        "nome": "Cazé TV",
+        "pais_origem": "Brasil",
+        "ano_fundacao": 2022,
+        "fundador": "Casimiro Miguel",
+        "sede": "Rio de Janeiro, Brasil",
+        "site_oficial": "https://www.youtube.com/cazetv",
+        "logomarca_imagem": "/Logos/cazetv-logo.svg"
+      },
+      {
+        "marca_id": 4,
+        "nome": "GitHub",
+        "pais_origem": "Estados Unidos",
+        "ano_fundacao": 2008,
+        "fundador": "Tom Preston-Werner, Chris Wanstrath, PJ Hyett",
+        "sede": "San Francisco, Califórnia",
+        "site_oficial": "https://github.com",
+        "logomarca_imagem": "/Logos/github-mark-white.svg"
+      },
+      {
+        "marca_id": 5,
+        "nome": "Aptiv",
+        "pais_origem": "Estados Unidos",
+        "ano_fundacao": 1994,
+        "fundador": "Delphi Automotive Systems",
+        "sede": "Schaffhausen, Suíça",
+        "site_oficial": "https://www.aptiv.com/",
+        "logomarca_imagem": "/Logos/Aptiv_logo.svg"
+      },
+      {
+        "marca_id": 6,
+        "nome": "CEMIG",
+        "pais_origem": "Brasil",
+        "ano_fundacao": 1952,
+        "fundador": "Juscelino Kubitschek",
+        "sede": "Belo Horizonte, Brasil",
+        "site_oficial": "https://www.cemig.com.br/",
+        "logomarca_imagem": "/Logos/Companhia_Energética_de_Minas_Gerais_logo.svg"
+      }
+    ]
+  }
