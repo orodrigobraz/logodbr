@@ -36,20 +36,9 @@ const LogoGame: React.FC<LogoGameProps> = ({
     if (gameState.isCorrect || gameState.showLogo) {
       return 0;
     }
-    // Blur começa em 50px e diminui ~8.33px a cada tentativa
-    // Máximo de 50px de blur (100% oculto) e mínimo de 0px (0% oculto)
+    // Blur começa em 50px (100%) e diminui proporcionalmente até 0px
     const blurPixels = Math.max(0, 50 - (gameState.attempts * (50 / 6)));
     return blurPixels;
-  };
-
-  // Calcular porcentagem de blur para exibição
-  const calculateBlurPercentage = (): number => {
-    if (gameState.isCorrect || gameState.showLogo) {
-      return 0;
-    }
-    // Percentual começa em 100% e diminui ~16.67% a cada tentativa
-    const blurPercentage = Math.max(0, 100 - (gameState.attempts * (100 / 6)));
-    return blurPercentage;
   };
 
   const generateSuggestions = (input: string) => {
